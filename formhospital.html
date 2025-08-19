@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body{
+            background-color: lightskyblue;
+        }
+        form{
+            background-color: aliceblue;
+            width: 70%;
+            margin: 15px;
+            margin-left: auto;
+            margin-right: auto;
+            border: 10px solid lightcyan;
+            border-radius: 15px;
+            padding: 10px;
+
+        }
+        input{
+
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+
+        legend{
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border: 5px solid lightblue;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            padding: 6px;
+        }
+        .love{
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border: 5px solid lightblue;
+            border-radius: 4px;
+            margin: 10px;
+            padding: 6px;
+        }
+        .button{
+            text-align: center;
+        }
+        .submit{
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border: 5px solid lightblue;
+            border-radius: 15px;
+            margin-bottom: 5px;
+            padding: 5px;
+        }
+        .reset{
+             text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border: 5px solid lightblue;
+            border-radius: 15px;
+            margin-top: 5px;
+            padding: 5px;
+        }
+
+
+        .submit:hover{
+            background-color: lightgreen;
+
+        }
+        .reset:hover{
+            background-color: lightcoral;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <form action="recievemessage.html" target="_blank">
+        <fieldset>
+            <legend>Patient Information</legend>
+
+            <div class="love">
+                <label for="firstname">Your First Name</label>
+                <input type="text" name="firstname" placeholder="Enter your first name" id="firstname" required>
+            </div>
+            <br>
+            <div class="love">
+                <label for="lastname">Your Last Name</label>
+                <input type="text" name="lastname" placeholder="Enter your last name" id="lastname" required>
+            </div>
+            <br>
+            <div class="love">
+                <label for="id">Your National ID</label>
+                <input type="number" name="nationalid" placeholder="Enter your national ID" id="id" maxlength="11" required>
+            </div>
+            <br>
+            <div class="love">
+                <label for="phonenum">Phone Number</label>
+                <input type="number" name="phonenumber" placeholder="Enter your phone number" id="phonenum" required >
+            </div>
+            <br>
+            <div class="love">
+                <label for="email">Email</label>
+                <input type="email" name="email" placeholder="Enter your email" id="email">
+            </div>
+            <br>
+            <div class="love">
+                <label for="birth">Your Birth Date</label>
+                <input type="date" name="birthdate" id="birth">
+            </div>
+            <br>
+            <div class="love">
+                <label for="doctor">Choose a Doctor</label>
+                <select id="doctor" name="doctor">
+                    <optgroup label="Cardiologist Section">
+                        <option>Dr. Mina Wadee</option>
+                    </optgroup>
+                    <optgroup label="Dermatologist">
+                        <option >Dr. Yehia Elghazal </option>
+                    </optgroup>
+                    <optgroup label="Neurologist">
+                        <option >Dr. Mohamed Behery</option>
+                    </optgroup>
+                    <optgroup label="Pediatrician">
+                        <option >Dr. Yehia Elshenawy</option>
+                    </optgroup>
+                </select>
+            </div>
+            <br>
+            <div class="love">
+                <label for="message">Describe Your Condition</label>
+                <textarea name="message" id="message" placeholder="Describe your condition" cols="40" rows="5"></textarea>
+            </div>
+            <br>
+            <div class="button">
+                 <button type="submit" class="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

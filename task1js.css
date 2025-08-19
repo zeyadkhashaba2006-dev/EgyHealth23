@@ -1,0 +1,144 @@
+body {
+    background-color: lightskyblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header {
+    background-color: aliceblue;
+    padding: 10px;
+    width: 70%;
+    margin: 15px auto;
+    box-shadow: 0 0 12px lightgray;
+    text-align: center;
+}
+nav {
+    background-color: aliceblue;
+    padding: 5px;
+    width: 70%;
+    margin: 15px auto;
+    box-shadow: 0 0 12px lightgray;
+    text-align: center;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(8, 69, 122);
+}
+section {
+    width: 70%;
+    margin: 15px auto;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px lightgray;
+}
+section h2 {
+    color: lightskyblue;
+    margin-bottom: 10px;
+    text-align: center;
+}
+section p {
+    color: black;
+    text-align: center;
+}
+.imgage {
+    width: 120px;
+    height: 120px;
+    border: 3px solid lightskyblue;
+    border-radius: 60px;
+}
+.doctor-card {
+    background: aliceblue;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 6px lightgray;
+}
+.doctor-card h3 {
+    color: lightskyblue;
+}
+.btn {
+    display: inline-block;
+    background: lightskyblue;
+    color: white;
+    padding: 10px;
+    margin: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background: deepskyblue;
+}
+.booking {
+    text-decoration: none;
+    color: aliceblue;
+}
+footer {
+    width: 70%;
+    margin: 15px auto;
+    text-align: center;
+    padding: 10px;
+    background: aliceblue;
+    box-shadow: 0 0 12px lightgray;
+}
+
+
+table {
+    width: 100%;
+    text-align: center;
+    background: aliceblue;
+}
+table th, table td {
+    border: 1px solid lightgray;
+    padding: 8px;
+}
+table th {
+    background: lightskyblue;
+    color: white;
+}
+
+
+form {
+    text-align: center;
+    margin-top: 10px;
+}
+form input, form textarea {
+    width: 80%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+form button {
+    background: lightskyblue;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+form button:hover {
+    background: deepskyblue;
+}
+
+progress {
+    width: 80%;
+    height: 20px;
+    display: block;
+    margin: 10px auto;
+}
+
+section {
+    width: 70%;
+    margin: 15px auto;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px lightgray;
+}
+section h2 {
+    color: lightskyblue;
+    margin-bottom: 10px;
+    text-align: center;
+}
+section p {
+    color: black;
+    text-align: center;
+}
